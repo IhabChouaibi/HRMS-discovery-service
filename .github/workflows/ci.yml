@@ -53,7 +53,7 @@ jobs:
           context: .
           push: true
           tags: |
-            ihab0/gateway-service:${{ steps.version.outputs.VERSION }}
-            ihab0/gateway-service:latest
+            ihab0/dicovery-service:${{ steps.version.outputs.VERSION }}
+            ihab0/discovery-service:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
